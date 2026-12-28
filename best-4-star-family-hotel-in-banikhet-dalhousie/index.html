@@ -42,7 +42,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--font-body);background:var(--off-white);color:var(--text);line-height:1.7;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--primary);text-underline-offset:3px}
 h1,h2,h3{font-family:var(--font-heading);color:var(--text);line-height:1.2;font-weight:600}
 h1{font-size:clamp(2.1rem,1.6rem + 2.6vw,3.6rem);color:#fff}
@@ -92,7 +92,7 @@ ul.tick li{padding-left:1.5rem;position:relative;margin:.35rem 0;font-size:.98re
 ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--primary);font-weight:700}
 .two{display:grid;gap:2.5rem;grid-template-columns:1fr 1fr;align-items:center}
 @media(max-width:820px){.two{grid-template-columns:1fr}.top nav{display:none}}
-.two img{border-radius:8px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.two img{border-radius:8px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--gray-light);border-radius:8px;overflow:hidden;margin-top:1.5rem}
 th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--gray-light);font-size:.98rem}
 th{background:var(--primary);color:#fff;font-weight:600}
@@ -157,7 +157,7 @@ footer p{margin-top:.8rem}
 @media(max-width:600px){.pill{gap:.5rem .8rem;padding:.6rem 1rem;font-size:.95rem}.checks{gap:.4rem 1rem;font-size:.95rem}.hprice strong{font-size:1.45rem}}
 /* directions */
 .dir{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2.5rem;align-items:start}
-.dir img{aspect-ratio:4/3;max-height:340px;object-fit:cover;width:100%;border-radius:8px}
+.dir img{aspect-ratio:4/3;max-height:340px;object-fit:cover;width:100%;height:auto;border-radius:8px}
 .facts{list-style:none;margin:1rem 0 1.3rem;border-top:1px solid var(--gray-light)}
 .facts li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--gray-light);font-size:.98rem}
 .facts li b{font-weight:600;color:var(--text)}
@@ -357,13 +357,15 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
 
 /* photo strip + related links */
 .ph figure{margin:0}
-.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 4px 6px rgba(26,42,31,.07)}
+.ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 4px 6px rgba(26,42,31,.07)}
 .ph figcaption{margin-top:.7rem;font-size:.9rem;color:var(--gray-dark);text-align:center}
 .rl a.card{display:block;text-decoration:none;padding:1.4rem 1.5rem;transition:transform .2s}
 .rl a.card:hover{transform:translateY(-3px)}
 .rl a.card h3{color:var(--primary);margin-bottom:.4rem}
 .rl a.card p{margin:0}
 .sec-c .wrap>.lead.tx{text-align:center;margin-left:auto;margin-right:auto}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.gal figure{margin:0}.gal img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 35%;border-radius:12px;display:block}.gal figcaption{font-size:.9rem;margin-top:8px;opacity:.8}@media(max-width:700px){.gal{grid-template-columns:1fr 1fr}}
+.gal.pt img{aspect-ratio:3/4;object-position:50% 50%}.vids{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:18px;justify-content:center;margin-top:28px}.vids video{width:100%;height:auto;aspect-ratio:9/16;border-radius:12px;background:#1e3d2a;display:block}.vids figure{margin:0}.vids figcaption{font-size:.9rem;margin-top:8px;opacity:.8;text-align:center}@media(max-width:700px){.vids{grid-template-columns:1fr 1fr;gap:10px}}.gal.ls{grid-template-columns:repeat(2,1fr)}.gal.ls img{aspect-ratio:3/2;object-position:50% 50%}
 </style>
 <script type="application/ld+json">
 {
@@ -375,12 +377,13 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
    "name": "Hotel Nature Valley",
    "url": "https://naturevalley.in/",
    "image": [
-    "https://naturevalley.in/images/gallery/exterior-mountain-view-banikhet.webp",
-    "https://naturevalley.in/images/rooms/deluxe-mountain-view-banikhet.webp",
-    "https://naturevalley.in/images/rooms/super-deluxe-valley-view-banikhet.webp",
-    "https://naturevalley.in/images/rooms/luxury-room-banikhet.webp",
-    "https://naturevalley.in/images/gallery/swimming-pool-banikhet.webp",
-    "https://naturevalley.in/images/gallery/restaurant-dining-banikhet.webp"
+    "https://naturevalley.in/images/gallery/exterior-mountain-view-og.jpg",
+    "https://naturevalley.in/images/gallery/guest-room-bed-orange-runner-banikhet.webp",
+    "https://naturevalley.in/images/gallery/guest-room-bed-and-sitting-table-banikhet.webp",
+    "https://naturevalley.in/images/gallery/guest-room-wide-view-curtains-banikhet.webp",
+    "https://naturevalley.in/images/gallery/guest-room-pull-out-sofa-bed-banikhet.webp",
+    "https://naturevalley.in/images/gallery/guest-room-sitting-area-banikhet.webp",
+    "https://naturevalley.in/images/gallery/guest-room-bed-headboard-banikhet.webp"
    ],
    "telephone": "+91-97796-16655",
    "email": "reservation@naturevalley.in",
@@ -402,28 +405,86 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
     "addressCountry": "IN"
    },
    "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Swimming pool", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Restaurant", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Fitness centre", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Lift", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Air conditioning with heating", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "24-hour front desk", "value": true }
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Swimming pool",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Restaurant",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Fitness centre",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free parking",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free WiFi",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Lift",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Air conditioning with heating",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "24-hour front desk",
+     "value": true
+    }
    ],
    "description": "Hotel Nature Valley is a 45-room family hotel at Banikhet, about 8 km before Dalhousie, with a glass-roofed pool, multi-cuisine restaurant, fitness centre and free parking.",
    "hasMap": "https://www.google.com/maps/place/Hotel+Nature+Valley,+Banikhet/@32.5481396,75.9526147,17z",
    "containsPlace": [
-    { "@id": "https://naturevalley.in/rooms/#deluxe" },
-    { "@id": "https://naturevalley.in/rooms/#super-deluxe" },
-    { "@id": "https://naturevalley.in/rooms/#luxury" },
-    { "@id": "https://naturevalley.in/#pool" }
+    {
+     "@id": "https://naturevalley.in/rooms/#deluxe"
+    },
+    {
+     "@id": "https://naturevalley.in/rooms/#super-deluxe"
+    },
+    {
+     "@id": "https://naturevalley.in/rooms/#luxury"
+    },
+    {
+     "@id": "https://naturevalley.in/#pool"
+    }
    ],
    "logo": "https://naturevalley.in/images/icons/logo.webp",
    "contactPoint": [
-    { "@type": "ContactPoint", "contactType": "reservations", "telephone": "+91-97796-16655", "email": "reservation@naturevalley.in", "areaServed": "IN" },
-    { "@type": "ContactPoint", "contactType": "reservations", "telephone": "+91-98160-49850", "email": "reservation@naturevalley.in", "areaServed": "IN" },
-    { "@type": "ContactPoint", "contactType": "reservations", "telephone": "+91-98150-49850", "email": "reservation@naturevalley.in", "areaServed": "IN" }
+    {
+     "@type": "ContactPoint",
+     "contactType": "reservations",
+     "telephone": "+91-97796-16655",
+     "email": "reservation@naturevalley.in",
+     "areaServed": "IN"
+    },
+    {
+     "@type": "ContactPoint",
+     "contactType": "reservations",
+     "telephone": "+91-98160-49850",
+     "email": "reservation@naturevalley.in",
+     "areaServed": "IN"
+    },
+    {
+     "@type": "ContactPoint",
+     "contactType": "reservations",
+     "telephone": "+91-98150-49850",
+     "email": "reservation@naturevalley.in",
+     "areaServed": "IN"
+    }
    ],
    "geo": {
     "@type": "GeoCoordinates",
@@ -433,11 +494,20 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
    "petsAllowed": false,
    "currenciesAccepted": "INR",
    "founder": [
-    { "@type": "Person", "name": "Ajay Khanka" },
-    { "@type": "Person", "name": "Ekta Khanka" }
+    {
+     "@type": "Person",
+     "name": "Ajay Khanka"
+    },
+    {
+     "@type": "Person",
+     "name": "Ekta Khanka"
+    }
    ],
    "foundingDate": "2020",
-   "numberOfEmployees": { "@type": "QuantitativeValue", "value": 35 },
+   "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 35
+   },
    "potentialAction": {
     "@type": "ReserveAction",
     "name": "Book a room at Hotel Nature Valley",
@@ -462,15 +532,41 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
    "description": "302 sq ft room with a double bed, mountain view and a window seating corner facing the hills. Sleeps up to four.",
    "url": "https://naturevalley.in/rooms/",
    "image": "https://naturevalley.in/images/rooms/deluxe-mountain-view-banikhet.webp",
-   "floorSize": { "@type": "QuantitativeValue", "value": 302, "unitCode": "FTK", "unitText": "sq ft" },
-   "bed": { "@type": "BedDetails", "typeOfBed": "Double bed", "numberOfBeds": 1 },
+   "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 302,
+    "unitCode": "FTK",
+    "unitText": "sq ft"
+   },
+   "bed": {
+    "@type": "BedDetails",
+    "typeOfBed": "Double bed",
+    "numberOfBeds": 1
+   },
    "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Television", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true }
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Air conditioning",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Television",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free WiFi",
+     "value": true
+    }
    ],
-   "containedInPlace": { "@id": "https://naturevalley.in/#hotel" },
-   "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 }
+   "containedInPlace": {
+    "@id": "https://naturevalley.in/#hotel"
+   },
+   "occupancy": {
+    "@type": "QuantitativeValue",
+    "maxValue": 4
+   }
   },
   {
    "@type": "HotelRoom",
@@ -479,15 +575,41 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
    "description": "400 sq ft room with a double bed, valley view and a dedicated dining corner. Sleeps up to four.",
    "url": "https://naturevalley.in/rooms/",
    "image": "https://naturevalley.in/images/rooms/super-deluxe-valley-view-banikhet.webp",
-   "floorSize": { "@type": "QuantitativeValue", "value": 400, "unitCode": "FTK", "unitText": "sq ft" },
-   "bed": { "@type": "BedDetails", "typeOfBed": "Double bed", "numberOfBeds": 1 },
+   "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 400,
+    "unitCode": "FTK",
+    "unitText": "sq ft"
+   },
+   "bed": {
+    "@type": "BedDetails",
+    "typeOfBed": "Double bed",
+    "numberOfBeds": 1
+   },
    "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Television", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true }
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Air conditioning",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Television",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free WiFi",
+     "value": true
+    }
    ],
-   "containedInPlace": { "@id": "https://naturevalley.in/#hotel" },
-   "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 }
+   "containedInPlace": {
+    "@id": "https://naturevalley.in/#hotel"
+   },
+   "occupancy": {
+    "@type": "QuantitativeValue",
+    "maxValue": 4
+   }
   },
   {
    "@type": "HotelRoom",
@@ -496,94 +618,578 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
    "description": "600 sq ft room with a king bed, forest view and extra family space, suited to longer stays and bigger groups.",
    "url": "https://naturevalley.in/rooms/",
    "image": "https://naturevalley.in/images/rooms/luxury-room-banikhet.webp",
-   "floorSize": { "@type": "QuantitativeValue", "value": 600, "unitCode": "FTK", "unitText": "sq ft" },
-   "bed": { "@type": "BedDetails", "typeOfBed": "King bed", "numberOfBeds": 1 },
+   "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 600,
+    "unitCode": "FTK",
+    "unitText": "sq ft"
+   },
+   "bed": {
+    "@type": "BedDetails",
+    "typeOfBed": "King bed",
+    "numberOfBeds": 1
+   },
    "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Television", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true }
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Air conditioning",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Television",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free WiFi",
+     "value": true
+    }
    ],
-   "containedInPlace": { "@id": "https://naturevalley.in/#hotel" }
+   "containedInPlace": {
+    "@id": "https://naturevalley.in/#hotel"
+   }
   },
   {
    "@type": "WebPage",
    "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#page",
    "url": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/",
    "name": "Best 4 Star Family Hotel in Banikhet Dalhousie",
-   "about": { "@id": "https://naturevalley.in/#hotel" },
+   "about": {
+    "@id": "https://naturevalley.in/#hotel"
+   },
    "mentions": [
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dalhousie" },
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#panchpula" },
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#kalatop" },
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dainkund" },
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#khajjiar" },
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#chamba" },
-    { "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dharamshala" }
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dalhousie"
+    },
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#panchpula"
+    },
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#kalatop"
+    },
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dainkund"
+    },
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#khajjiar"
+    },
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#chamba"
+    },
+    {
+     "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dharamshala"
+    }
    ],
    "image": [
-    { "@type": "ImageObject", "contentUrl": "https://naturevalley.in/images/gallery/exterior-mountain-view-banikhet.webp", "caption": "Lawn terrace and exterior of Hotel Nature Valley with green hills in Banikhet", "width": 1200, "height": 954 },
-    { "@type": "ImageObject", "contentUrl": "https://naturevalley.in/images/gallery/swimming-pool-banikhet.webp", "caption": "Glass-roofed swimming pool with mosaic-tiled edges at Hotel Nature Valley, Banikhet", "width": 1200, "height": 800 },
-    { "@type": "ImageObject", "contentUrl": "https://naturevalley.in/images/gallery/terrace-mountain-view-banikhet.webp", "caption": "Mountain view from the terrace at Hotel Nature Valley, Banikhet", "width": 1200, "height": 675 },
-    { "@type": "ImageObject", "contentUrl": "https://naturevalley.in/images/gallery/restaurant-dining-banikhet.webp", "caption": "In-house multi-cuisine restaurant dining hall at Hotel Nature Valley, Banikhet", "width": 1200, "height": 800 },
-    { "@type": "ImageObject", "contentUrl": "https://naturevalley.in/images/gallery/banquet-hall-banikhet.webp", "caption": "Banquet hall with draped chairs and round tables at Hotel Nature Valley, Banikhet", "width": 1200, "height": 800 }
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-bed-orange-runner-banikhet.webp",
+     "caption": "A guest room with a double bed and AC",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-bed-and-sitting-table-banikhet.webp",
+     "caption": "A guest room with a bed, a sitting table and a sofa bed",
+     "width": 787,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-wide-view-curtains-banikhet.webp",
+     "caption": "A spacious guest room with a bed and full-width curtains",
+     "width": 787,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-pull-out-sofa-bed-banikhet.webp",
+     "caption": "A pull-out sofa bed in a guest room",
+     "width": 787,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-sitting-area-banikhet.webp",
+     "caption": "A sitting area in a guest room",
+     "width": 787,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-bed-headboard-banikhet.webp",
+     "caption": "A double bed with a tufted headboard",
+     "width": 787,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-wide-bed-ac-rug-banikhet.webp",
+     "caption": "A guest room at Hotel Nature Valley with a double bed, air conditioner and a woven rug",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-tv-unit-deer-frames-banikhet.webp",
+     "caption": "A guest room at Hotel Nature Valley with a bed, a TV unit and framed deer pictures",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-window-mountain-view-banikhet.webp",
+     "caption": "A guest room window at Hotel Nature Valley looking out on forested hills",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-round-table-and-bed-banikhet.webp",
+     "caption": "A guest room at Hotel Nature Valley with a bed, a round table and full-width curtains",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-patterned-wall-bed-banikhet.webp",
+     "caption": "A guest room at Hotel Nature Valley with a double bed, patterned feature wall and ceiling fan",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/terrace-table-spread-meal-banikhet.webp",
+     "caption": "A terrace table at Hotel Nature Valley laid with a spread of dishes and juice",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/chicken-biryani-bowl-restaurant-banikhet.webp",
+     "caption": "A bowl of chicken biryani with onion rings served at Hotel Nature Valley",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/fruit-and-salad-platter-restaurant-banikhet.webp",
+     "caption": "A fruit and salad platter in a glass boat dish served at Hotel Nature Valley",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/mint-lemon-cooler-with-umbrella-banikhet.webp",
+     "caption": "A mint and lemon cooler with a straw and paper umbrella on the terrace at Hotel Nature Valley",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/hotel-nature-valley-front-facade-banikhet.webp",
+     "caption": "The front of Hotel Nature Valley in Banikhet with its red-trimmed gable and entrance",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/hotel-signboard-banikhet.webp",
+     "caption": "The Hotel Nature Valley signboard pointing to rooms and banquet, restaurant, swimming pool, gym and spa, and conference room",
+     "width": 788,
+     "height": 1400
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/sunset-over-hills-from-terrace-banikhet.webp",
+     "caption": "Sunset over the hills near Banikhet seen from the Hotel Nature Valley terrace",
+     "width": 1400,
+     "height": 788
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/hills-and-clouds-view-from-hotel-banikhet.webp",
+     "caption": "Hills and clouds near Banikhet seen from Hotel Nature Valley",
+     "width": 1400,
+     "height": 788
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/fresh-fruit-plate-restaurant-banikhet.webp",
+     "caption": "A fresh fruit plate served at Hotel Nature Valley",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/veg-hakka-noodles-restaurant-banikhet.webp",
+     "caption": "Vegetable noodles served in a white bowl at Hotel Nature Valley",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/fresh-salad-plate-restaurant-banikhet.webp",
+     "caption": "A fresh cucumber and cabbage salad at Hotel Nature Valley",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/blue-mint-mocktail-rooftop-banikhet.webp",
+     "caption": "A blue mint and lime mocktail on the rooftop terrace at Hotel Nature Valley, with the valley behind",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/rooftop-dining-table-setting-banikhet.webp",
+     "caption": "A set dining table with red cushioned seating on the terrace at Hotel Nature Valley",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-double-bed-green-cushions-banikhet.webp",
+     "caption": "A guest room at Hotel Nature Valley with a double bed, headboard and green cushions",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-sofa-and-wall-frames-banikhet.webp",
+     "caption": "A guest room at Hotel Nature Valley with a bed, a sofa and framed wall art",
+     "width": 787,
+     "height": 1399
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://naturevalley.in/images/gallery/guest-room-bathroom-washbasin-banikhet.webp",
+     "caption": "A bathroom washbasin with a wall-mounted tap in a guest room at Hotel Nature Valley",
+     "width": 787,
+     "height": 1399
+    }
    ],
    "dateModified": "2026-12-04",
    "primaryImageOfPage": {
     "@type": "ImageObject",
     "contentUrl": "https://naturevalley.in/images/hero/hero-poster.webp"
    },
-   "isPartOf": { "@id": "https://naturevalley.in/#website" },
+   "isPartOf": {
+    "@id": "https://naturevalley.in/#website"
+   },
    "hasPart": [
-    { "@id": "https://naturevalley.in/rooms/#room-types" }
+    {
+     "@id": "https://naturevalley.in/rooms/#room-types"
+    }
+   ],
+   "video": [
+    {
+     "@type": "VideoObject",
+     "name": "Entrance of Hotel Nature Valley, Banikhet",
+     "description": "A short video of the entrance of Hotel Nature Valley at Banikhet near Dalhousie.",
+     "thumbnailUrl": "https://naturevalley.in/images/gallery/hotel-entrance-banikhet-poster.webp",
+     "contentUrl": "https://naturevalley.in/images/gallery/hotel-entrance-banikhet.mp4",
+     "uploadDate": "2026-12-04",
+     "duration": "PT7S",
+     "width": 720,
+     "height": 1280
+    },
+    {
+     "@type": "VideoObject",
+     "name": "Lobby and reception of Hotel Nature Valley, Banikhet",
+     "description": "A short video of the lobby and reception desk of Hotel Nature Valley at Banikhet near Dalhousie.",
+     "thumbnailUrl": "https://naturevalley.in/images/gallery/hotel-lobby-reception-banikhet-poster.webp",
+     "contentUrl": "https://naturevalley.in/images/gallery/hotel-lobby-reception-banikhet.mp4",
+     "uploadDate": "2026-12-04",
+     "duration": "PT7S",
+     "width": 720,
+     "height": 1280
+    }
    ]
   },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://naturevalley.in/" },
-    { "@type": "ListItem", "position": 2, "name": "Best 4 Star Family Hotel in Banikhet Dalhousie", "item": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/" }
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://naturevalley.in/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Best 4 Star Family Hotel in Banikhet Dalhousie",
+     "item": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/"
+    }
    ]
   },
   {
    "@type": "FAQPage",
    "mainEntity": [
-    { "@type": "Question", "name": "Is Hotel Nature Valley a good family hotel in Banikhet?", "acceptedAnswer": { "@type": "Answer", "text": "The answer depends on what your family needs, but guests rate it 4.7 on Google from 2,200+ reviews. It offers rooms that sleep up to four, a glass-roofed pool, a multi-cuisine restaurant and free parking, 8 km from Dalhousie town." } },
-    { "@type": "Question", "name": "How many people can stay in one room?", "acceptedAnswer": { "@type": "Answer", "text": "The Deluxe and Super Deluxe rooms each sleep up to four. Rooms are sold on double occupancy, and each room can take one extra mattress, so a family of four fits as 2 adults and 2 children. For larger groups, message us on WhatsApp so we can confirm bedding for your dates." } },
-    { "@type": "Question", "name": "Is there a kids' play area?", "acceptedAnswer": { "@type": "Answer", "text": "We have no children's club or separate kids' pool, but table tennis and carrom are free, and there is no play area. The pool is for guests aged 12 and above with a parent supervising, and there is no lifeguard." } },
-    { "@type": "Question", "name": "What food does the hotel serve?", "acceptedAnswer": { "@type": "Answer", "text": "The in-house restaurant serves North Indian, Himachali and continental food, vegetarian and non-vegetarian, and is open to non-resident guests too. Breakfast is 8 to 10:30 am, lunch 1 to 3 pm and dinner 8 to 10:30 pm, and it seats 64 indoors and 32 on the open terrace. Popular dishes include dal dhaba with desi ghee, paneer mumtaz, veg kofta and home-style chicken curry, with mutton rogan josh on demand. There is no separate children's menu and alcohol is not served. Room service runs from 8 am to 10:30 pm at no extra charge, and we can pack lunches for sightseeing, charged by the order. You can book room-only or with breakfast, lunch and dinner." } },
-    { "@type": "Question", "name": "How far is the hotel from Dalhousie and Khajjiar?", "acceptedAnswer": { "@type": "Answer", "text": "Dalhousie town is 7.5 to 8 km, about 21 minutes. Khajjiar is 26.4 to 28.6 km, about 1 hour 10 minutes each way." } },
-    { "@type": "Question", "name": "Is Hotel Nature Valley only for families?", "acceptedAnswer": { "@type": "Answer", "text": "No. Couples, friends and business guests stay with us too. If you want a comfortable 4-star hotel near Dalhousie for any kind of trip, the same rooms, pool and restaurant apply." } },
-    { "@type": "Question", "name": "Which room is best for a family of four?", "acceptedAnswer": { "@type": "Answer", "text": "The Deluxe room sleeps up to four and is our starting category. If you want more space, the Luxury room is 600 sq ft with a king bed and extra family space. Message us on WhatsApp to confirm bedding for your dates." } },
-    { "@type": "Question", "name": "How many nights should we stay?", "acceptedAnswer": { "@type": "Answer", "text": "Three nights suits most families: one to settle in, one for Dalhousie town and Panchpula, and one for a longer trip to Khajjiar. Add a night if you also want to visit Chamba." } },
-    { "@type": "Question", "name": "Can we host a family function?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We have a banquet hall and lawns for weddings and family celebrations. The banquet hall holds 150 people, the lawn holds 150 people and the conference hall holds 30." } },
-    { "@type": "Question", "name": "What are the extra person and child charges?", "acceptedAnswer": { "@type": "Answer", "text": "Extra person: ₹999 on the CP plan and ₹1,599 on the MAP plan. Child aged 6 to 12 years: ₹799 on CP and ₹1,449 on MAP. Infants and children aged 1 to 6 years stay free." } },
-    { "@type": "Question", "name": "How many rooms does the hotel have?", "acceptedAnswer": { "@type": "Answer", "text": "Hotel Nature Valley has 45 rooms, with a lift and ground-floor rooms on request." } },
-    { "@type": "Question", "name": "Is there a doctor, pharmacy or ATM nearby?", "acceptedAnswer": { "@type": "Answer", "text": "The nearest hospital is about 1 km away, and a doctor is on call subject to availability. A pharmacy, an ATM and other shops are 200 m from the hotel, and the nearest petrol pump is about 1 km away." } },
-    { "@type": "Question", "name": "Can you arrange taxis and sightseeing?", "acceptedAnswer": { "@type": "Answer", "text": "We do not arrange railway-station pickups, and fares for hired taxis depend on the season. We can also help you plan your sightseeing." } },
-    { "@type": "Question", "name": "Who can use the swimming pool, and what are the rules?", "acceptedAnswer": { "@type": "Answer", "text": "Guests aged 12 and above, with a parent supervising. The pool is complimentary for in-house guests, non-resident guests cannot use it, and swimwear and a swim cap are compulsory. Please bring your own swimwear, and we can give you a swim cap. The pool is 22 ft by 10 ft, 4 ft 8 in to 5 ft 10 in deep." } },
-    { "@type": "Question", "name": "Does the hotel have power backup, WiFi and laundry?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The hotel has a generator and an inverter, a front desk that is open 24 hours and CCTV. WiFi works inside all rooms, and Airtel and Jio give the best signal. A laundry service (washing, ironing and dry cleaning) is available at listed rates. Hot water runs from 7 to 11 am and 7 to 10 pm." } },
-    { "@type": "Question", "name": "Can we celebrate a birthday or sit round a bonfire?", "acceptedAnswer": { "@type": "Answer", "text": "Birthday cake and decoration together cost ₹2,000. A bonfire is available in winter at ₹2,000, depending on availability. We do not offer a barbecue. Table tennis and carrom are free, and the gym is free for guests aged 16 and above, open 7 to 10 am and 6 to 9 pm." } },
-    { "@type": "Question", "name": "How do I reach the hotel from the station or airport?", "acceptedAnswer": { "@type": "Answer", "text": "The nearest railway station is Pathankot, about 2 hours by road. The nearest airports are Gaggal (Kangra), about 3 hours away, and Amritsar, about 3.5 hours away." } },
-    { "@type": "Question", "name": "Who runs the hotel, and who stays here?", "acceptedAnswer": { "@type": "Answer", "text": "Hotel Nature Valley opened in 2020 and is run by founders Ajay and Ekta Khanka with a team of 35 who speak Hindi and English. It has fire safety clearance and HP Tourism registration CBA-TSM-5/56-2017-2083. Guests mostly come from Punjab, Delhi NCR, Gujarat and Maharashtra, and many are couples, friends and families. International guests are welcome, and international cards are accepted, though payment is in INR only." } }
+    {
+     "@type": "Question",
+     "name": "Is Hotel Nature Valley a good family hotel in Banikhet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The answer depends on what your family needs, but guests rate it 4.7 on Google from 2,200+ reviews. It offers rooms that sleep up to four, a glass-roofed pool, a multi-cuisine restaurant and free parking, 8 km from Dalhousie town."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many people can stay in one room?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Deluxe and Super Deluxe rooms each sleep up to four. Rooms are sold on double occupancy, and each room can take one extra mattress, so a family of four fits as 2 adults and 2 children. For larger groups, message us on WhatsApp so we can confirm bedding for your dates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a kids' play area?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We have no children's club or separate kids' pool, but table tennis and carrom are free, and there is no play area. The pool is for guests aged 12 and above with a parent supervising, and there is no lifeguard."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What food does the hotel serve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The in-house restaurant serves North Indian, Himachali and continental food, vegetarian and non-vegetarian, and is open to non-resident guests too. Breakfast is 8 to 10:30 am, lunch 1 to 3 pm and dinner 8 to 10:30 pm, and it seats 64 indoors and 32 on the open terrace. Popular dishes include dal dhaba with desi ghee, paneer mumtaz, veg kofta and home-style chicken curry, with mutton rogan josh on demand. There is no separate children's menu and alcohol is not served. Room service runs from 8 am to 10:30 pm at no extra charge, and we can pack lunches for sightseeing, charged by the order. You can book room-only or with breakfast, lunch and dinner."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far is the hotel from Dalhousie and Khajjiar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dalhousie town is 7.5 to 8 km, about 21 minutes. Khajjiar is 26.4 to 28.6 km, about 1 hour 10 minutes each way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Hotel Nature Valley only for families?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Couples, friends and business guests stay with us too. If you want a comfortable 4-star hotel near Dalhousie for any kind of trip, the same rooms, pool and restaurant apply."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which room is best for a family of four?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Deluxe room sleeps up to four and is our starting category. If you want more space, the Luxury room is 600 sq ft with a king bed and extra family space. Message us on WhatsApp to confirm bedding for your dates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many nights should we stay?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three nights suits most families: one to settle in, one for Dalhousie town and Panchpula, and one for a longer trip to Khajjiar. Add a night if you also want to visit Chamba."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we host a family function?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We have a banquet hall and lawns for weddings and family celebrations. The banquet hall holds 150 people, the lawn holds 150 people and the conference hall holds 30."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the extra person and child charges?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Extra person: ₹999 on the CP plan and ₹1,599 on the MAP plan. Child aged 6 to 12 years: ₹799 on CP and ₹1,449 on MAP. Infants and children aged 1 to 6 years stay free."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many rooms does the hotel have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hotel Nature Valley has 45 rooms, with a lift and ground-floor rooms on request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a doctor, pharmacy or ATM nearby?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The nearest hospital is about 1 km away, and a doctor is on call subject to availability. A pharmacy, an ATM and other shops are 200 m from the hotel, and the nearest petrol pump is about 1 km away."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you arrange taxis and sightseeing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We do not arrange railway-station pickups, and fares for hired taxis depend on the season. We can also help you plan your sightseeing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who can use the swimming pool, and what are the rules?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Guests aged 12 and above, with a parent supervising. The pool is complimentary for in-house guests, non-resident guests cannot use it, and swimwear and a swim cap are compulsory. Please bring your own swimwear, and we can give you a swim cap. The pool is 22 ft by 10 ft, 4 ft 8 in to 5 ft 10 in deep."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the hotel have power backup, WiFi and laundry?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The hotel has a generator and an inverter, a front desk that is open 24 hours and CCTV. WiFi works inside all rooms, and Airtel and Jio give the best signal. A laundry service (washing, ironing and dry cleaning) is available at listed rates. Hot water runs from 7 to 11 am and 7 to 10 pm."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we celebrate a birthday or sit round a bonfire?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Birthday cake and decoration together cost ₹2,000. A bonfire is available in winter at ₹2,000, depending on availability. We do not offer a barbecue. Table tennis and carrom are free, and the gym is free for guests aged 16 and above, open 7 to 10 am and 6 to 9 pm."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I reach the hotel from the station or airport?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The nearest railway station is Pathankot, about 2 hours by road. The nearest airports are Gaggal (Kangra), about 3 hours away, and Amritsar, about 3.5 hours away."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who runs the hotel, and who stays here?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hotel Nature Valley opened in 2020 and is run by founders Ajay and Ekta Khanka with a team of 35 who speak Hindi and English. It has fire safety clearance and HP Tourism registration CBA-TSM-5/56-2017-2083. Guests mostly come from Punjab, Delhi NCR, Gujarat and Maharashtra, and many are couples, friends and families. International guests are welcome, and international cards are accepted, though payment is in INR only."
+     }
+    }
    ]
   },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dalhousie", "name": "Dalhousie town (Gandhi Chowk)", "description": "Colonial-era churches, Mall Road, cafes, St. John's Church and views across five Himalayan hills. About 7.5 to 8 km from Hotel Nature Valley, around 21 minutes by road.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#panchpula", "name": "Panchpula", "description": "Waterfall streams and the Ajit Singh Memorial. About 10.1 km from Hotel Nature Valley, around 30 minutes by road.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#kalatop", "name": "Kalatop Wildlife Sanctuary", "description": "Protected cedar trails and Himalayan wildlife. About 16.6 km from Hotel Nature Valley, around 55 minutes by road.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dainkund", "name": "Dainkund Peak", "description": "The highest viewpoint in Dalhousie, with the Pholani Devi Temple. About 17.8 km from Hotel Nature Valley, around 50 minutes by road.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#khajjiar", "name": "Khajjiar", "description": "A high-altitude meadow with a lake and forest walks, known as the Mini Switzerland of India. About 26.4 to 28.6 km from Hotel Nature Valley, around 1 hour 10 minutes by road.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#chamba", "name": "Chamba", "description": "Chaugan ground, Lakshmi Narayan Temple and the Ravi river. About 44.1 km from Hotel Nature Valley, around 1 hour 26 minutes by road.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "TouristAttraction", "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dharamshala", "name": "Dharamshala / McLeod Ganj", "description": "Tibetan monasteries, mountain cafes, the HPCA Cricket Stadium and the Triund trailhead. About 99 km from Hotel Nature Valley, around 3 hours 15 minutes by road, suited to a day trip.", "address": { "@type": "PostalAddress", "addressRegion": "Himachal Pradesh", "addressCountry": "IN" } },
-  { "@type": "WebSite", "@id": "https://naturevalley.in/#website", "url": "https://naturevalley.in/", "name": "Hotel Nature Valley", "inLanguage": "en-IN", "publisher": { "@id": "https://naturevalley.in/#hotel" } },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dalhousie",
+   "name": "Dalhousie town (Gandhi Chowk)",
+   "description": "Colonial-era churches, Mall Road, cafes, St. John's Church and views across five Himalayan hills. About 7.5 to 8 km from Hotel Nature Valley, around 21 minutes by road.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#panchpula",
+   "name": "Panchpula",
+   "description": "Waterfall streams and the Ajit Singh Memorial. About 10.1 km from Hotel Nature Valley, around 30 minutes by road.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#kalatop",
+   "name": "Kalatop Wildlife Sanctuary",
+   "description": "Protected cedar trails and Himalayan wildlife. About 16.6 km from Hotel Nature Valley, around 55 minutes by road.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dainkund",
+   "name": "Dainkund Peak",
+   "description": "The highest viewpoint in Dalhousie, with the Pholani Devi Temple. About 17.8 km from Hotel Nature Valley, around 50 minutes by road.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#khajjiar",
+   "name": "Khajjiar",
+   "description": "A high-altitude meadow with a lake and forest walks, known as the Mini Switzerland of India. About 26.4 to 28.6 km from Hotel Nature Valley, around 1 hour 10 minutes by road.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#chamba",
+   "name": "Chamba",
+   "description": "Chaugan ground, Lakshmi Narayan Temple and the Ravi river. About 44.1 km from Hotel Nature Valley, around 1 hour 26 minutes by road.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "TouristAttraction",
+   "@id": "https://naturevalley.in/best-4-star-family-hotel-in-banikhet-dalhousie/#dharamshala",
+   "name": "Dharamshala / McLeod Ganj",
+   "description": "Tibetan monasteries, mountain cafes, the HPCA Cricket Stadium and the Triund trailhead. About 99 km from Hotel Nature Valley, around 3 hours 15 minutes by road, suited to a day trip.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Himachal Pradesh",
+    "addressCountry": "IN"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://naturevalley.in/#website",
+   "url": "https://naturevalley.in/",
+   "name": "Hotel Nature Valley",
+   "inLanguage": "en-IN",
+   "publisher": {
+    "@id": "https://naturevalley.in/#hotel"
+   }
+  },
   {
    "@type": "ItemList",
    "@id": "https://naturevalley.in/rooms/#room-types",
    "name": "Room types at Hotel Nature Valley",
    "numberOfItems": 3,
    "itemListElement": [
-    { "@type": "ListItem", "position": 1, "item": { "@id": "https://naturevalley.in/rooms/#deluxe" } },
-    { "@type": "ListItem", "position": 2, "item": { "@id": "https://naturevalley.in/rooms/#super-deluxe" } },
-    { "@type": "ListItem", "position": 3, "item": { "@id": "https://naturevalley.in/rooms/#luxury" } }
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@id": "https://naturevalley.in/rooms/#deluxe"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@id": "https://naturevalley.in/rooms/#super-deluxe"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@id": "https://naturevalley.in/rooms/#luxury"
+     }
+    }
    ]
   },
   {
@@ -591,7 +1197,9 @@ section:not(.hero) .rv-big,section.rv .big{font-size:clamp(3rem,2.4rem + 2vw,4.2
    "@id": "https://naturevalley.in/#pool",
    "name": "Glass-roofed swimming pool at Hotel Nature Valley",
    "description": "A glass-roofed pool of 22 ft by 10 ft for guests aged 12 and above. Open from 1 March to 30 September, 8 am to 7 pm, and closed from 1 October to 28 February. There is no lifeguard. Up to 30 swimmers at a time; maintenance is done at night when the pool is closed.",
-   "containedInPlace": { "@id": "https://naturevalley.in/#hotel" }
+   "containedInPlace": {
+    "@id": "https://naturevalley.in/#hotel"
+   }
   }
  ]
 }
@@ -726,7 +1334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="lead">A few corners of the property that families ask about most. See more in our <a href="/gallery/">photo gallery</a>.</p>
   <div class="grid g3 ph">
    <figure><img src="/images/gallery/terrace-mountain-view-banikhet.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Mountain view from the terrace at Hotel Nature Valley, a family hotel in Banikhet"><figcaption>The terrace, for slow evenings while the children unwind</figcaption></figure>
-   <figure><img src="/images/gallery/restaurant-dining-banikhet.webp" width="1200" height="800" loading="lazy" decoding="async" alt="In-house multi-cuisine restaurant dining hall at Hotel Nature Valley, Banikhet"><figcaption>The <a href="/amenities/">restaurant</a>: North Indian, Himachali and continental</figcaption></figure>
+   <figure><img src="/images/gallery/north-indian-meal-restaurant-banikhet.webp" width="900" height="675" loading="lazy" decoding="async" alt="North Indian meal served in the multi-cuisine restaurant at Hotel Nature Valley, Banikhet"><figcaption>The <a href="/amenities/">restaurant</a>: North Indian, Himachali and continental</figcaption></figure>
    <figure><img src="/images/gallery/banquet-hall-banikhet.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Banquet hall with draped chairs and round tables for family functions at Hotel Nature Valley"><figcaption>The <a href="/weddings/">banquet hall</a>, for birthdays and family functions</figcaption></figure>
   </div>
  </div>
@@ -888,7 +1496,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  </div>
 </section>
 
-<section class="alt" id="faq">
+<section class="alt"><div class="wrap"><p class="eyebrow">Real photos</p><h2>Guests, food and welcome at the hotel</h2><p class="lead">Photos from the hotel and its dining room.</p><div class="gal"><figure><img src="/images/gallery/families-and-friends-hotel-nature-valley-banikhet.webp" width="900" height="900" loading="lazy" decoding="async" alt="Families and friends with children outside Hotel Nature Valley, Banikhet"><figcaption>Families and friends at the hotel</figcaption></figure><figure><img src="/images/gallery/family-at-hotel-entrance-banikhet.webp" width="900" height="900" loading="lazy" decoding="async" alt="A family standing at the entrance of Hotel Nature Valley in daylight"><figcaption>A family at the entrance</figcaption></figure><figure><img src="/images/gallery/guests-outside-hotel-entrance-banikhet.webp" width="900" height="900" loading="lazy" decoding="async" alt="A group of guests outside Hotel Nature Valley, Banikhet"><figcaption>A group of guests outside the hotel</figcaption></figure><figure><img src="/images/gallery/guests-dining-restaurant-banikhet.webp" width="720" height="900" loading="lazy" decoding="async" alt="Two guests having dinner in the restaurant at Hotel Nature Valley"><figcaption>Guests having dinner in the restaurant</figcaption></figure><figure><img src="/images/gallery/north-indian-meal-restaurant-banikhet.webp" width="900" height="675" loading="lazy" decoding="async" alt="A North Indian vegetarian meal laid out on a table in the Hotel Nature Valley restaurant"><figcaption>A North Indian meal at the restaurant</figcaption></figure><figure><img src="/images/gallery/himachali-welcome-reception-banikhet.webp" width="900" height="900" loading="lazy" decoding="async" alt="Two women in traditional Himachali dress with a welcome thali at the reception of Hotel Nature Valley"><figcaption>A traditional Himachali welcome at reception</figcaption></figure></div></div></section>
+<section><div class="wrap"><p class="eyebrow">Inside the hotel</p><h2>Rooms, entrance and lobby</h2><p class="lead">Real photos and short videos from the hotel: our rooms, the entrance and the lobby.</p><div class="gal pt"><figure><img src="/images/gallery/guest-room-bed-orange-runner-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a double bed, orange runner and AC"><figcaption>A room with a double bed and AC</figcaption></figure><figure><img src="/images/gallery/guest-room-bed-and-sitting-table-banikhet.webp" width="787" height="1400" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a bed, a round sitting table and a sofa bed"><figcaption>A room with a bed and a sitting table</figcaption></figure><figure><img src="/images/gallery/guest-room-wide-view-curtains-banikhet.webp" width="787" height="1400" loading="lazy" decoding="async" alt="A spacious guest room at Hotel Nature Valley with a bed, floor lamp and full-width curtains"><figcaption>A wide view of a room</figcaption></figure><figure><img src="/images/gallery/guest-room-pull-out-sofa-bed-banikhet.webp" width="787" height="1400" loading="lazy" decoding="async" alt="A pull-out sofa bed in a guest room at Hotel Nature Valley"><figcaption>A room with a pull-out sofa bed</figcaption></figure><figure><img src="/images/gallery/guest-room-sitting-area-banikhet.webp" width="787" height="1400" loading="lazy" decoding="async" alt="A sitting area with a round table and sofa in a guest room at Hotel Nature Valley"><figcaption>A sitting area in a room</figcaption></figure><figure><img src="/images/gallery/guest-room-bed-headboard-banikhet.webp" width="787" height="1400" loading="lazy" decoding="async" alt="A double bed with a tufted headboard and fresh white linen at Hotel Nature Valley"><figcaption>A freshly made bed</figcaption></figure><figure><img src="/images/gallery/guest-room-double-bed-green-cushions-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a double bed, headboard and green cushions"><figcaption>A room with green cushions</figcaption></figure><figure><img src="/images/gallery/guest-room-sofa-and-wall-frames-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a bed, a sofa and framed wall art"><figcaption>A room with a sofa</figcaption></figure><figure><img src="/images/gallery/guest-room-bathroom-washbasin-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A bathroom washbasin with a wall-mounted tap in a guest room at Hotel Nature Valley"><figcaption>A room bathroom washbasin</figcaption></figure><figure><img src="/images/gallery/guest-room-wide-bed-ac-rug-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a double bed, air conditioner and a woven rug"><figcaption>A room with a double bed and AC</figcaption></figure><figure><img src="/images/gallery/guest-room-tv-unit-deer-frames-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a bed, a TV unit and framed deer pictures"><figcaption>A room with a TV unit</figcaption></figure><figure><img src="/images/gallery/guest-room-window-mountain-view-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A guest room window at Hotel Nature Valley looking out on forested hills"><figcaption>A room window facing the hills</figcaption></figure><figure><img src="/images/gallery/guest-room-round-table-and-bed-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a bed, a round table and full-width curtains"><figcaption>A room with a round table and curtains</figcaption></figure><figure><img src="/images/gallery/guest-room-patterned-wall-bed-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A guest room at Hotel Nature Valley with a double bed, patterned feature wall and ceiling fan"><figcaption>A room with a feature wall</figcaption></figure></div><div class="vids"><figure><video controls muted playsinline preload="none" width="720" height="1280" poster="/images/gallery/hotel-entrance-banikhet-poster.webp" aria-label="Entrance of Hotel Nature Valley"><source src="/images/gallery/hotel-entrance-banikhet.webm" type="video/webm"><source src="/images/gallery/hotel-entrance-banikhet.mp4" type="video/mp4"></video><figcaption>Entrance of Hotel Nature Valley</figcaption></figure><figure><video controls muted playsinline preload="none" width="720" height="1280" poster="/images/gallery/hotel-lobby-reception-banikhet-poster.webp" aria-label="Lobby and reception of Hotel Nature Valley"><source src="/images/gallery/hotel-lobby-reception-banikhet.webm" type="video/webm"><source src="/images/gallery/hotel-lobby-reception-banikhet.mp4" type="video/mp4"></video><figcaption>Lobby and reception of Hotel Nature Valley</figcaption></figure></div></div></section>
+<section class="alt"><div class="wrap"><p class="eyebrow">Food and terrace</p><h2>Meals, drinks and the terrace</h2><p class="lead">Real photos from the hotel kitchen and the open terrace.</p><div class="gal pt"><figure><img src="/images/gallery/fresh-fruit-plate-restaurant-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A fresh fruit plate served at Hotel Nature Valley"><figcaption>Fresh fruit plate</figcaption></figure><figure><img src="/images/gallery/veg-hakka-noodles-restaurant-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="Vegetable noodles served in a white bowl at Hotel Nature Valley"><figcaption>Vegetable noodles</figcaption></figure><figure><img src="/images/gallery/fresh-salad-plate-restaurant-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A fresh cucumber and cabbage salad at Hotel Nature Valley"><figcaption>A fresh salad</figcaption></figure><figure><img src="/images/gallery/blue-mint-mocktail-rooftop-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A blue mint and lime mocktail on the rooftop terrace at Hotel Nature Valley, with the valley behind"><figcaption>A mint and lime mocktail on the terrace</figcaption></figure><figure><img src="/images/gallery/rooftop-dining-table-setting-banikhet.webp" width="787" height="1399" loading="lazy" decoding="async" alt="A set dining table with red cushioned seating on the terrace at Hotel Nature Valley"><figcaption>A table set on the terrace</figcaption></figure><figure><img src="/images/gallery/terrace-table-spread-meal-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A terrace table at Hotel Nature Valley laid with a spread of dishes and juice"><figcaption>A meal laid out on the terrace</figcaption></figure><figure><img src="/images/gallery/chicken-biryani-bowl-restaurant-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A bowl of chicken biryani with onion rings served at Hotel Nature Valley"><figcaption>Chicken biryani</figcaption></figure><figure><img src="/images/gallery/fruit-and-salad-platter-restaurant-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A fruit and salad platter in a glass boat dish served at Hotel Nature Valley"><figcaption>A fruit and salad platter</figcaption></figure><figure><img src="/images/gallery/mint-lemon-cooler-with-umbrella-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="A mint and lemon cooler with a straw and paper umbrella on the terrace at Hotel Nature Valley"><figcaption>A mint and lemon cooler</figcaption></figure></div></div></section>
+<section><div class="wrap"><p class="eyebrow">The hotel and its views</p><h2>The front of the hotel and the hills around it</h2><p class="lead">Real photos of the entrance, the signboard and the view from the terrace.</p><div class="gal pt"><figure><img src="/images/gallery/hotel-nature-valley-front-facade-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="The front of Hotel Nature Valley in Banikhet with its red-trimmed gable and entrance"><figcaption>The front of the hotel</figcaption></figure><figure><img src="/images/gallery/hotel-signboard-banikhet.webp" width="788" height="1400" loading="lazy" decoding="async" alt="The Hotel Nature Valley signboard pointing to rooms and banquet, restaurant, swimming pool, gym and spa, and conference room"><figcaption>The hotel signboard</figcaption></figure></div><div class="gal ls"><figure><img src="/images/gallery/sunset-over-hills-from-terrace-banikhet.webp" width="1400" height="788" loading="lazy" decoding="async" alt="Sunset over the hills near Banikhet seen from the Hotel Nature Valley terrace"><figcaption>Sunset over the hills from the terrace</figcaption></figure><figure><img src="/images/gallery/hills-and-clouds-view-from-hotel-banikhet.webp" width="1400" height="788" loading="lazy" decoding="async" alt="Hills and clouds near Banikhet seen from Hotel Nature Valley"><figcaption>Hills and clouds from the hotel</figcaption></figure></div></div></section>
+>
  <div class="wrap">
   <p class="eyebrow">Questions</p>
   <h2>Questions about the best 4 star family hotel in Banikhet Dalhousie, answered</h2>
