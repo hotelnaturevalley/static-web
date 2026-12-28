@@ -513,7 +513,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--font-body);color:var(--text);background:var(--off-white);font-size:var(--text-base);line-height:1.7;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--primary);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{color:var(--primary-dark)}
 .container{max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding)}
@@ -620,7 +620,7 @@ td:last-child{font-weight:600;color:var(--primary)}
 /* story */
 .story{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,5vw,4rem);align-items:center}
 @media(max-width:900px){.story{grid-template-columns:1fr}}
-.story img{border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);aspect-ratio:1/1;object-fit:cover;object-position:center top;width:100%}
+.story img{border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);aspect-ratio:1/1;object-fit:cover;object-position:center top;width:100%;height:auto}
 blockquote{font-family:var(--font-body);font-size:var(--text-lg);line-height:1.7;color:var(--text);border-left:3px solid var(--accent);padding-left:1.2rem;margin:1.2rem 0}
 blockquote cite{display:block;font-size:.95rem;font-style:normal;color:var(--gray-dark);margin-top:.6rem}
 
@@ -641,7 +641,7 @@ details p{padding:0 1.3rem 1.2rem;margin:0}
 
 /* photos */
 .photo{margin:0;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);background:var(--white)}
-.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;display:block}
+.photo img{width:100%;height:auto;object-fit:cover;aspect-ratio:4/3;display:block}
 .photo figcaption{padding:.65rem 1rem;font-size:.88rem;color:var(--gray-dark);line-height:1.4}
 .inline-photo{margin-bottom:1.6rem}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
@@ -1363,7 +1363,7 @@ ci.addEventListener('change',function(){var n=new Date(ci.value+'T00:00:00');n.s
     <p class="subtitle" style="max-width:720px">These are the hotel's own photos, so what you see here is what you'll walk into.</p>
     <div class="gallery">
       <figure class="photo wide"><img src="/images/gallery/exterior-mountain-view-banikhet.webp" alt="Lawn terrace at Hotel Nature Valley, Banikhet with black iron tables and chairs and green hills behind" loading="lazy" decoding="async" width="1200" height="954"><figcaption>The lawn terrace, with the green hills of Banikhet behind it.</figcaption></figure>
-      <figure class="photo"><img src="/images/gallery/restaurant-dining-banikhet.webp" alt="Dining hall at Hotel Nature Valley, Banikhet with round tables and maroon chairs" loading="lazy" decoding="async" width="1200" height="800"><figcaption>Dining hall.</figcaption></figure>
+      <figure class="photo"><img src="/images/gallery/north-indian-meal-restaurant-banikhet.webp" alt="North Indian meal laid out on a table in the restaurant at Hotel Nature Valley, Banikhet" loading="lazy" decoding="async" width="900" height="675"><figcaption>In-house restaurant dining.</figcaption></figure>
       <figure class="photo"><img src="/images/gallery/banquet-hall-banikhet.webp" alt="Banquet hall at Hotel Nature Valley, Banikhet with draped chairs and round tables" loading="lazy" decoding="async" width="1200" height="800"><figcaption>Banquet hall.</figcaption></figure>
       <figure class="photo"><img src="/images/gallery/terrace-mountain-view-banikhet.webp" alt="Mountain view from terrace at Hotel Nature Valley, Banikhet" loading="lazy" decoding="async" width="1200" height="675"><figcaption>Terrace mountain view.</figcaption></figure>
       <figure class="photo"><img src="/images/gallery/swimming-pool-banikhet.webp" alt="Glass-roofed swimming pool at Hotel Nature Valley, Banikhet" loading="lazy" decoding="async" width="1200" height="800"><figcaption>The swimming pool, open in winter too.</figcaption></figure>
